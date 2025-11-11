@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/konat/Downloads/apache-tomcat-9.0.108-windows-x64/WhatsappClone/src/networking/Server.java</file>
+            <file>file:/C:/Users/konat/Downloads/apache-tomcat-9.0.108-windows-x64/WhatsappClone/src/networking/Client.java</file>
+            <file>file:/C:/Users/konat/Downloads/apache-tomcat-9.0.108-windows-x64/WhatsappClone/src/model/User.java</file>
+            <file>file:/C:/Users/konat/Downloads/apache-tomcat-9.0.108-windows-x64/WhatsappClone/src/model/Message.java</file>
+            <file>file:/C:/Users/konat/Downloads/apache-tomcat-9.0.108-windows-x64/WhatsappClone/src/database/DBConnection.java</file>
+            <file>file:/C:/Users/konat/Downloads/apache-tomcat-9.0.108-windows-x64/WhatsappClone/src/database/UserDAO.java</file>
+            <file>file:/C:/Users/konat/Downloads/apache-tomcat-9.0.108-windows-x64/WhatsappClone/src/database/MessageDAO.java</file>
+            <file>file:/C:/Users/konat/Downloads/apache-tomcat-9.0.108-windows-x64/WhatsappClone/src/ui/LoginForm.java</file>
+            <file>file:/C:/Users/konat/Downloads/apache-tomcat-9.0.108-windows-x64/WhatsappClone/src/ui/RegisterForm.java</file>
+            <file>file:/C:/Users/konat/Downloads/apache-tomcat-9.0.108-windows-x64/WhatsappClone/src/ui/ChatWindow.java</file>
+            <file>file:/C:/Users/konat/Downloads/apache-tomcat-9.0.108-windows-x64/WhatsappClone/src/Main.java</file>
+        </group>
+    </open-files>
+</project-private>
